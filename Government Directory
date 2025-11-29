@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>Municipality of Tanza — Government Directory</title>
+
+<style>
+:root{
+  --darkgreen:#006400;
+  --blue:#1E90FF;
+  --muted:#6b7280;
+  --bg:#f8f8ff;
+  --white:#ffffff;
+  --radius:10px;
+  --shadow:0 6px 14px rgba(10,10,10,0.05);
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:var(--bg);
+  color:#111;
+  padding:20px;
+  line-height:1.4;
+}
+
+h1{
+  color:var(--darkgreen);
+  margin-bottom:14px;
+  font-size:26px;
+}
+
+h2{
+  color:var(--darkgreen);
+  margin:20px 0 10px;
+  font-size:20px;
+}
+
+h3{
+  color:var(--blue);
+  margin:16px 0 12px;
+  font-size:17px;
+}
+
+.grid{
+  display:grid;
+  gap:14px;
+  grid-template-columns:repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.card{
+  background:var(--white);
+  padding:16px;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+
+.small{font-size:13px;color:var(--muted)}
+
+/* FILTER BUTTONS */
+.filter-bar{
+  margin:12px 0 22px;
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+}
+
+.filter-bar a{
+  padding:8px 14px;
+  border-radius:8px;
+  background:var(--white);
+  color:var(--darkgreen);
+  border:1px solid var(--darkgreen);
+  text-decoration:none;
+  font-size:14px;
+  font-weight:bold;
+}
+
+.filter-bar a:hover{
+  background:var(--darkgreen);
+  color:white;
+}
+
+/* SECTION FILTERING (CSS ONLY) */
+section{display:none;}
+:target{display:block;}
+
+#all{display:block;}
+</style>
+
+</head>
+<body>
+
+<h1>Tanza, Cavite — Government Directory (2025–2028)</h1>
+
+<!-- FILTER BAR (NO JS) -->
+<div class="filter-bar">
+  <a href="#all">Show All</a>
+  <a href="#officials">Officials</a>
+  <a href="#executive">Executive & Administrative</a>
+  <a href="#social">Social & Public Services</a>
+  <a href="#regulatory">Regulatory & Operational</a>
+  <a href="#safety">Safety & Emergency</a>
+</div>
+
+<!-- ALL CONTENT (DEFAULT) -->
+<section id="all">
+
+  <h2>Elected Officials</h2>
+  <div class="grid">
+    <div class="card"><strong>Archangelo B. Matro</strong><div class="small">Mayor</div></div>
+    <div class="card"><strong>Raymundo A. Del Rosario</strong><div class="small">Vice Mayor</div></div>
+    <div class="card"><strong>Sangguniang Bayan Members</strong><div class="small">2025–2028</div></div>
+
+    <div class="card"><strong>Myron S. Ner</strong><div class="small">SB Member</div></div>
+    <div class="card"><strong>Concepcion Jocelyn D. Pangan</strong><div class="small">SB Member</div></div>
+    <div class="card"><strong>Joselito P. Arca</strong><div class="small">SB Member</div></div>
+    <div class="card"><strong>Antonio A. Del Rosario Jr.</strong><div class="small">SB Member</div></div>
+    <div class="card"><strong>Niño Federico B. Matro</strong><div class="small">SB Member</div></div>
+    <div class="card"><strong>Sheryl Lyn Langit-Gervacio</strong><div class="small">SB Member</div></div>
+    <div class="card"><strong>Alexis B. Dones</strong><div class="small">SB Member</div></div>
+    <div class="card"><strong>Ryan G. Mintu</strong><div class="small">SB Member</div></div>
+  </div>
+
+  <h2>Municipal Departments / Offices</h2>
+
+  <h3>Executive & Administrative Offices</h3>
+  <div class="grid">
+    <div class="card"><strong>Office of the Mayor</strong></div>
+    <div class="card"><strong>Office of the Vice Mayor</strong></div>
+    <div class="card"><strong>Sangguniang Bayan Office</strong></div>
+    <div class="card"><strong>Municipal Planning & Development Office (MPDO)</strong></div>
+    <div class="card"><strong>Municipal Budget Office (MBO)</strong></div>
+    <div class="card"><strong>Municipal Accounting Office (MAO)</strong></div>
+    <div class="card"><strong>Municipal Treasurer’s Office (MTO)</strong></div>
+    <div class="card"><strong>Municipal Assessor’s Office (MAssO)</strong></div>
+    <div class="card"><strong>General Services Office (GSO)</strong></div>
+    <div class="card"><strong>Human Resource Management Office (HRMO)</strong></div>
+    <div class="card"><strong>Information Technology Unit (ITU)</strong></div>
+    <div class="card"><strong>Public Information Office (PIO)</strong></div>
+  </div>
+
+  <h3>Social & Public Services Offices</h3>
+  <div class="grid">
+    <div class="card"><strong>Municipal Social Welfare & Development Office (MSWDO)</strong></div>
+    <div class="card"><strong>Municipal Health Office / Rural Health Unit (MHO / RHU)</strong></div>
+    <div class="card"><strong>Municipal Nutrition Office (MNO)</strong></div>
+    <div class="card"><strong>Public Employment Service Office (PESO)</strong></div>
+  </div>
+
+  <h3>Regulatory & Operational Offices</h3>
+  <div class="grid">
+    <div class="card"><strong>Business Permit & Licensing Office (BPLO)</strong></div>
+    <div class="card"><strong>Market Operations Office</strong></div>
+    <div class="card"><strong>Municipal Agriculture Office (OMAG)</strong></div>
+    <div class="card"><strong>Municipal Engineering Office (MEO)</strong></div>
+    <div class="card"><strong>Municipal Environment & Natural Resources Office (MENRO)</strong></div>
+  </div>
+
+  <h3>Safety & Emergency Offices</h3>
+  <div class="grid">
+    <div class="card"><strong>Municipal Disaster Risk Reduction & Management Office (MDRRMO)</strong></div>
+    <div class="card"><strong>Office for Public Safety / Civil Security Unit</strong></div>
+  </div>
+
+</section>
+
+<!-- FILTERED SECTIONS (NO JS) -->
+
+<section id="officials">
+<h2>Elected Officials</h2>
+<div class="grid">
+  <div class="card"><strong>Archangelo B. Matro</strong><div class="small">Mayor</div></div>
+  <div class="card"><strong>Raymundo A. Del Rosario</strong><div class="small">Vice Mayor</div></div>
+  <div class="card"><strong>Myron S. Ner</strong></div>
+  <div class="card"><strong>Concepcion Jocelyn D. Pangan</strong></div>
+  <div class="card"><strong>Joselito P. Arca</strong></div>
+  <div class="card"><strong>Antonio A. Del Rosario Jr.</strong></div>
+  <div class="card"><strong>Niño Federico B. Matro</strong></div>
+  <div class="card"><strong>Sheryl Lyn Langit-Gervacio</strong></div>
+  <div class="card"><strong>Alexis B. Dones</strong></div>
+  <div class="card"><strong>Ryan G. Mintu</strong></div>
+</div>
+</section>
+
+<section id="executive">
+<h2>Executive & Administrative Offices</h2>
+<div class="grid">
+  <div class="card"><strong>Office of the Mayor</strong></div>
+  <div class="card"><strong>Office of the Vice Mayor</strong></div>
+  <div class="card"><strong>Sangguniang Bayan Office</strong></div>
+  <div class="card"><strong>Municipal Planning & Development Office (MPDO)</strong></div>
+  <div class="card"><strong>Municipal Budget Office (MBO)</strong></div>
+  <div class="card"><strong>Municipal Accounting Office (MAO)</strong></div>
+  <div class="card"><strong>Municipal Treasurer’s Office (MTO)</strong></div>
+  <div class="card"><strong>Municipal Assessor’s Office (MAssO)</strong></div>
+  <div class="card"><strong>General Services Office (GSO)</strong></div>
+  <div class="card"><strong>Human Resource Management Office (HRMO)</strong></div>
+  <div class="card"><strong>Information Technology Unit (ITU)</strong></div>
+  <div class="card"><strong>Public Information Office (PIO)</strong></div>
+</div>
+</section>
+
+<section id="social">
+<h2>Social & Public Services Offices</h2>
+<div class="grid">
+  <div class="card"><strong>Municipal Social Welfare & Development Office (MSWDO)</strong></div>
+  <div class="card"><strong>Municipal Health Office / Rural Health Unit (MHO / RHU)</strong></div>
+  <div class="card"><strong>Municipal Nutrition Office (MNO)</strong></div>
+  <div class="card"><strong>Public Employment Service Office (PESO)</strong></div>
+</div>
+</section>
+
+<section id="regulatory">
+<h2>Regulatory & Operational Offices</h2>
+<div class="grid">
+  <div class="card"><strong>Business Permit & Licensing Office (BPLO)</strong></div>
+  <div class="card"><strong>Market Operations Office</strong></div>
+  <div class="card"><strong>Municipal Agriculture Office (OMAG)</strong></div>
+  <div class="card"><strong>Municipal Engineering Office (MEO)</strong></div>
+  <div class="card"><strong>Municipal Environment & Natural Resources Office (MENRO)</strong></div>
+</div>
+</section>
+
+<section id="safety">
+<h2>Safety & Emergency Offices</h2>
+<div class="grid">
+  <div class="card"><strong>Municipal Disaster Risk Reduction & Management Office (MDRRMO)</strong></div>
+  <div class="card"><strong>Office for Public Safety / Civil Security Unit</strong></div>
+</div>
+</section>
+
+</body>
+</html>
